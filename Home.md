@@ -1,6 +1,6 @@
 # **Satyapan**
 ## "Praman Patram"
-**(Sanskrit origin word meaning ***Certificate Verification***)**
+**(***Sanskrit origin word meaning*** ***Certificate Verification***)**
 ***
 
 
